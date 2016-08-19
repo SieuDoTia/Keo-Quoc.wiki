@@ -9,5 +9,7 @@ Xem ảnh ý tưởng ở với:
 
 ![Tứa Ví Dụ Cho Phim Kẹo Quốc](https://github.com/SieuDoTia/Keo-Quoc/blob/master/Cảnh 03.png)Cảnh 03
 
+![Tứa Ví Dụ Cho Phim Kẹo Quốc](https://github.com/SieuDoTia/Keo-Quoc/blob/master/Gia Đình.png)Gia Đình
+
 Ảnh thử nghiệm tạo xài phần mềm Blender
 ![Tứa Ví Dụ Cho Phim Kẹo Quốc](https://github.com/SieuDoTia/Keo-Quoc/blob/master/Kẹo Quốc - Ảnh Thử Nghiệm.png)Thử Nghiệm Blender
