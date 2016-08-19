@@ -1,13 +1,13 @@
-![Tứa Ví Dụ Cho Phim Kẹo Quốc](https://github.com/SieuDoTia/Keo-Quoc/blob/master/Tựa.png)!
+![Tựa Ví Dụ Cho Phim Kẹo Quốc](https://github.com/SieuDoTia/Keo-Quoc/blob/master/Tựa.png)Tựa
 
 Kẹo Quốc lảm một phiêu lưu trong một Thế Giới Bánh ngọt. Mục đích này là làm phim mở, đồ đạc phim được chia sẻ và xài lại làm nội dung mới như phim, trò chơi, v.v. mà không bị hạn chế.
 
 Xem ảnh ý tưởng ở với:
-![Tứa Ví Dụ Cho Phim Kẹo Quốc](https://github.com/SieuDoTia/Keo-Quoc/blob/master/Cảnh 00.png)!
+![Tứa Ví Dụ Cho Phim Kẹo Quốc](https://github.com/SieuDoTia/Keo-Quoc/blob/master/Cảnh 01.png)Cảnh 01
 
-![Tứa Ví Dụ Cho Phim Kẹo Quốc](https://github.com/SieuDoTia/Keo-Quoc/blob/master/Cảnh 01.png)!
+![Tứa Ví Dụ Cho Phim Kẹo Quốc](https://github.com/SieuDoTia/Keo-Quoc/blob/master/Cảnh 02.png)Cảnh 02
 
-![Tứa Ví Dụ Cho Phim Kẹo Quốc](https://github.com/SieuDoTia/Keo-Quoc/blob/master/Cảnh 02.png)!
+![Tứa Ví Dụ Cho Phim Kẹo Quốc](https://github.com/SieuDoTia/Keo-Quoc/blob/master/Cảnh 03.png)Cảnh 03
 
 Ảnh thử nghiệm tạo xài phần mềm Blender
-![Tứa Ví Dụ Cho Phim Kẹo Quốc](https://github.com/SieuDoTia/Keo-Quoc/blob/master/Thử Nghiệm.png)!
+![Tứa Ví Dụ Cho Phim Kẹo Quốc](https://github.com/SieuDoTia/Keo-Quoc/blob/master/Kẹo Quốc - Ảnh Thử Nghiệm.png)Thử Nghiệm Blender
