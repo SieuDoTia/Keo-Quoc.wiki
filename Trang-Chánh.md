@@ -14,5 +14,6 @@ Xem ảnh ý tưởng ở với:
 Ảnh thử nghiệm tạo xài phần mềm Blender
 ![Tứa Ví Dụ Cho Phim Kẹo Quốc](https://github.com/SieuDoTia/Keo-Quoc/blob/master/Kẹo Quốc - Ảnh Thử Nghiệm.png)Thử Nghiệm Blender
 
-Xưởng có thể giúp thiết kế:
+Xưởng có thể giúp thiết kế vật thể
+
 ![](https://github.com/SieuDoTia/Keo-Quoc/blob/master/www.pokedstudio.com.jpg)www.pokedstudio.com
