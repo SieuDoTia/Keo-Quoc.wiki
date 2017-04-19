@@ -12,7 +12,7 @@ Xem ảnh ý tưởng ở với:
 ![Tứa Ví Dụ Cho Phim Kẹo Quốc](https://github.com/SieuDoTia/Keo-Quoc/blob/master/Gia_Đình.png)Gia Đình
 
 Ảnh thử nghiệm tạo xài phần mềm Blender
-![Tứa Ví Dụ Cho Phim Kẹo Quốc](https://github.com/SieuDoTia/Keo-Quoc/blob/master/Kẹo_Quốc__Ảnh_Thử Nghiệm.png)Ảnh Thử Nghiệm Blender
+![Tứa Ví Dụ Cho Phim Kẹo Quốc](https://github.com/SieuDoTia/Keo-Quoc/blob/master/Kẹo_Quốc__Ảnh_Thử_Nghiệm.png)Ảnh Thử Nghiệm Blender
 
 Xưởng có thể giúp thiết kế vật thể
 
