@@ -16,7 +16,7 @@ Cảnh 03
 
 
 Ảnh thử nghiệm tạo xài phần mềm Blender
-![Tứa Ví Dụ Cho Phim Kẹo Quốc](https://github.com/SieuDoTia/Keo-Quoc/blob/master/Kẹo_Quốc__Ảnh_Thử_Nghiệm.png)Ảnh Thử Nghiệm Blender
+![Ảnh Thử Nghiệm Blender](https://github.com/SieuDoTia/Keo-Quoc/blob/master/K%E1%BA%B9o%20Qu%E1%BB%91c%20-%20%E1%BA%A2nh%20Th%E1%BB%AD%20Nghi%E1%BB%87m.png)
 
 Xưởng có thể giúp thiết kế vật thể
 
