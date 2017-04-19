@@ -12,8 +12,8 @@ Cảnh 02
 ![Cảnh 03](https://github.com/SieuDoTia/Keo-Quoc/blob/master/C%E1%BA%A3nh%2003.png)
 Cảnh 03
 
-![Gia Đình](https://github.com/SieuDoTia/Keo-Quoc/blob/master/C%E1%BA%A3nh%2001.png)
-
+![Gia Đình](https://github.com/SieuDoTia/Keo-Quoc/blob/master/Gia%20%C4%90%C3%ACnh.png)
+Gia Đình
 
 Ảnh thử nghiệm tạo xài phần mềm Blender
 ![Ảnh Thử Nghiệm Blender](https://github.com/SieuDoTia/Keo-Quoc/blob/master/K%E1%BA%B9o%20Qu%E1%BB%91c%20-%20%E1%BA%A2nh%20Th%E1%BB%AD%20Nghi%E1%BB%87m.png)
