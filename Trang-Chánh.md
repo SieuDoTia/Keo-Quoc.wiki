@@ -3,11 +3,11 @@
 Kẹo Quốc lảm một phiêu lưu trong một Thế Giới Bánh ngọt. Mục đích này là làm phim mở, đồ đạc phim được chia sẻ và xài lại làm nội dung mới như phim, trò chơi, v.v. mà không bị hạn chế.
 
 Xem ảnh ý tưởng ở với:
-![Tứa Ví Dụ Cho Phim Kẹo Quốc](https://github.com/SieuDoTia/Keo-Quoc/blob/master/Cảnh 01.png)Cảnh 01
+![Tứa Ví Dụ Cho Phim Kẹo Quốc](https://github.com/SieuDoTia/Keo-Quoc/blob/master/Cảnh_01.png)Cảnh 01
 
-![Tứa Ví Dụ Cho Phim Kẹo Quốc](https://github.com/SieuDoTia/Keo-Quoc/blob/master/Cảnh 02.png)Cảnh 02
+![Tứa Ví Dụ Cho Phim Kẹo Quốc](https://github.com/SieuDoTia/Keo-Quoc/blob/master/Cảnh_02.png)Cảnh 02
 
-![Tứa Ví Dụ Cho Phim Kẹo Quốc](https://github.com/SieuDoTia/Keo-Quoc/blob/master/Cảnh 03.png)Cảnh 03
+![Tứa Ví Dụ Cho Phim Kẹo Quốc](https://github.com/SieuDoTia/Keo-Quoc/blob/master/Cảnh_03.png)Cảnh 03
 
 ![Tứa Ví Dụ Cho Phim Kẹo Quốc](https://github.com/SieuDoTia/Keo-Quoc/blob/master/Gia Đình.png)Gia Đình
 
