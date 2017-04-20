@@ -1,4 +1,4 @@
-![Tựa Ví Dụ Cho Phim Kẹo Quốc](https://github.com/SieuDoTia/Keo-Quoc/blob/master/Tựa.png)Tựa
+![Tựa Ví Dụ Cho Phim Kẹo Quốc](https://github.com/SieuDoTia/Keo-Quoc/blob/master/Tu%CC%9B%CC%A3a.png)
 
 Kẹo Quốc lảm một phiêu lưu trong một Thế Giới Bánh ngọt. Mục đích này là làm phim mở, đồ đạc phim được chia sẻ và xài lại làm nội dung mới như phim, trò chơi, v.v. mà không bị hạn chế.
 
