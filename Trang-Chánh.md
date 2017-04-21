@@ -22,3 +22,6 @@ Gia Đình
 Xưởng có thể giúp thiết kế vật thể
 
 ![](https://github.com/SieuDoTia/Keo-Quoc/blob/master/www.pokedstudio.com.jpg)www.pokedstudio.com
+
+Người có thể giúp làm hế thống thiết nhanh các nhân vật người bạnh
+http://www.manuelbastioni.com/contacts.php
